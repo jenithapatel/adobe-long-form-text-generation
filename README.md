@@ -1,4 +1,4 @@
-# PAG-Capstone (Azure OpenAI edition)
+# PAG Implementation and Metric Evaluation 
 
 Reproduction of Table 2 from the Adobe PAG paper using Azure OpenAI on the
 LongLaMP benchmark. Five methods x three tasks:
