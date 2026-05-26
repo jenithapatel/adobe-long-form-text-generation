@@ -1,0 +1,131 @@
+[
+  {
+    "id": null,
+    "k": 4,
+    "retriever": "contriever",
+    "indices": [
+      73,
+      29,
+      250,
+      9
+    ],
+    "scores": [
+      1.0395500659942627,
+      0.9969441890716553,
+      0.9952520132064819,
+      0.9940676093101501
+    ],
+    "profile_entries": [
+      {
+        "abstract": "Active ultrasonic sensors for target tracking application may suffer from inter-sensor-interference if these highly dense deployed sensors are not scheduled, which can degrade the tracking performance. In this paper, we propose a dynamic distributed sensor scheduling (DSS) scheme, where the tasking sensor is elected spontaneously from the sensors with pending sensing tasks via random competition based on Carrier Sense Multiple Access (CSMA). The channel will be released immediately when sensing task is completed. Both simulation results and testbed experiment demonstrate the effectiveness of DSS scheme for large scale sensor networks in terms of system scalability and high tracking performance.",
+        "id": "53e9ace2b7602d97036c03cb",
+        "title": "Distributed Active Sensor Scheduling for Target Tracking in Ultrasonic Sensor Networks",
+        "year": 2012
+      },
+      {
+        "abstract": "Ultrasonic sensors are able to provide highly accurate measurements if they are properly scheduled, otherwise, the intersensor interference (ISI) could greatly deteriorate the performance. In addition, the scheduling scheme should be performed in a distributed and energy-efficient way so that it can be conveniently implemented for a large-scale network. In this paper, for target tracking with mult...",
+        "id": "53e9a0cab7602d97029b458b",
+        "title": "A Distributed TDMA Scheduling Algorithm for Target Tracking in Ultrasonic Sensor Networks.",
+        "year": 2013
+      },
+      {
+        "abstract": "Recently, demands for low-power wide-area (LPWA) machine-type communications have increased dramatically. It is expected that LPWA connections will reach 2 billion in 2020, exceeding the number of traditional cellular users. Narrowband Internet of Things (NB-IoT), a new radio access technology, has been released by the Third Generation Partnership Project for such demands. NB-IoT supports super coverage extension, massive number of connections and long user lifetime with low power cost and low device complexity. With such prominent features, NB-IoT has become one of the dominating technologies in LPWA networks, applicable to a large range of IoT application scenarios such as smart meter, smart parking, smart home, smart tracking, e-health, etc. However, NB-loT is still in its infancy, needing deep theoretical investigation of modeling and optimizing system performance. Also, emerging applications that can be enabled by NB-loT and implementation challenges therein need further exploration.",
+        "id": "5b3d98a217c44a510f7fef8b",
+        "title": "Guest Editorial Special Issue on Theories and Applications of NB-IoT.",
+        "year": 2018
+      },
+      {
+        "abstract": "As an emerging application, tracking mobile targets using distributed and networked sensors is gaining noticeable attentions in recent years. In this paper, we utilize ultrasonic sensors, which are traditionally viewed as basic ranging components, to build a target detection and tracking system. An integrated sensor node, with one communication/computation module, one Passive InfraRed (PIR) module and three ultrasonic modules, is designed to support local detection/ranging, data filtering and result reporting. Comprised of a set of the designed sensor nodes, our system is able to track the position of a dynamic target, using Extended Kalman Filter. Simulations and experimental results are given to evaluate performance bound and demonstrate the efficiency of our system.",
+        "id": "53e99c66b7602d970251533b",
+        "title": "Networked Ultrasonic Sensors for Target Tracking: An Experimental Study",
+        "year": 2009
+      }
+    ]
+  },
+  {
+    "id": null,
+    "k": 4,
+    "retriever": "contriever",
+    "indices": [
+      64,
+      67,
+      23,
+      69
+    ],
+    "scores": [
+      0.8992714881896973,
+      0.894883930683136,
+      0.8934950828552246,
+      0.8846607208251953
+    ],
+    "profile_entries": [
+      {
+        "abstract": "Traffic speed prediction is a crucial and challenging task for intelligent transportation systems. The prediction task can be accomplished via graph neural networks with structured data, but accurate traffic speed prediction is challenging due to the complexity of traffic systems and the constantly dynamic changing nature. To address these issues, a novel evolution temporal graph convolutional network (ETGCN) model is proposed in this paper. The ETGCN model first fuses multiple graph structures, and utilizes graph convolutional network (GCN) to model spatial correlation. Then, the spatial\u2013temporal dependence and their dynamical changes are learned simultaneously to predict traffic speed on a road network graph. Especially, a similarity-based attention method is proposed to fuse multiple graph adjacency matrices. Then, the gated recurrent unit is combined with GCN to capture spatial\u2013temporal correlations and their changing status, simultaneously. Extensive experiments on two large-scale datasets show that our methods provide more accurate prediction results than the existing state-of-the-art methods in every prediction horizon.",
+        "id": "6162c7885244ab9dcb4a8102",
+        "title": "Multiple dynamic graph based traffic speed prediction method",
+        "year": 2021
+      },
+      {
+        "abstract": "Structural controllability theory enables us to attain controllability of networked systems independent of edge weights. However, the theory is restricted to a strong assumption that all edge weights are independent of each other, limiting the practical application in most real life scenarios. In this paper, we develop a new theory to restore the controllability of networked systems with coupled edge weights, i.e., symmetric edge weights. Firstly, we show that an uncontrollable symmetric networked system can be transformed into a controllable temporal network by the sym-cactus-based segmentation method and provide the rigorous theoretical proof. Then we consider the least number of segmentation to restore the controllability as quickly as possible and reduce the problem to the classical set coverage problem. Finally, an approximate polynomial-time algorithm and a simulation example are provided to demonstrate the validity of our method.",
+        "id": "62d16cee5aee126c0fd38cec",
+        "title": "Fast Restoring the Controllability of Networked Systems With Symmetric Weights",
+        "year": 2022
+      },
+      {
+        "abstract": "Emerging communication-based train control techniques are a critical foundation for automatic or semiautomatic train operation for guaranteed safety, line utilization, operation efficiency, and energy saving toward intelligent rail transportation systems. Multiple-train cooperative control encounters great challenges from train control, communications, interval coordination, and uncertainties in operational environments. This paper introduces cooperative control methods and corresponding stability criterions for multiple trains under moving-block signaling systems. Two coordination scenarios are considered, and corresponding control algorithms are proposed, and their stabilities are established using Lyapunov and invariant-set theorems. The proposed controllers hold the minimal computation complexity, i.e., only one parameter needs online tuning by virtue of an ingenious parameter estimation technique. The methodologies utilize the information of \u201cnearest neighbor trains\u201d through onboard sensors and train\u2013train (T2T) communications but guarantee global deployment and performance of the multiple trains queuing. The control abilities of the algorithms under predecessor following and bidirectional architecture modes are analyzed and demonstrated to be effective via simulation studies.",
+        "id": "58437744ac44360f10834ee5",
+        "title": "Cooperative Control Synthesis and Stability Analysis of Multiple Trains Under Moving Signaling Systems.",
+        "year": 2016
+      },
+      {
+        "abstract": "This article is concerned with an expansive errors (EE)-based fuzzy adaptive prescribed performance control of a class of multiple-input and multiple-output nonlinear systems in the presence of unknown interconnection nonlinearities using fuzzy residual approximation technique. Based on an newly defined expansive error, residual nonlinearities\u2019 fuzzy approximation scheme is proposed. The merits of designed control can be presented as twofold: 1) by incorporating an EE-based technique into pioneering prescribed performance control methodology, the defined intermediate and output tracking errors are kept within the regions represented by preassigned functions and control parameters simultaneously and 2) expansive errors-related residual nonlinearity is approximated by fuzzy logic systems, which further ameliorates the output tracking performance by compensating the affects raised by composite inner and interconnection nonlinearities among subsystems. With the designed expansive errors-based fuzzy adaptive prescribed performance control, all the closed-loop signals are kept bounded in the sense of Lyapunov stability theorem. Comparative simulation studies are presented to verify the effectiveness and advantages of theoretical findings.",
+        "id": "62f6027790e50fcafdf0efe0",
+        "title": "Expansive Errors-Based Fuzzy Adaptive Prescribed Performance Control by Residual Approximation",
+        "year": 2022
+      }
+    ]
+  },
+  {
+    "id": null,
+    "k": 4,
+    "retriever": "contriever",
+    "indices": [
+      38,
+      22,
+      32,
+      49
+    ],
+    "scores": [
+      1.4680137634277344,
+      1.4089961051940918,
+      1.381604790687561,
+      1.3620822429656982
+    ],
+    "profile_entries": [
+      {
+        "abstract": "The speech generated by hidden Markov model (HMM) based speech synthesis method always sounds monotonous compared with natural recordings. An important reason is that the predicted F0 trajectories are over-smoothed. This arises from the adoption of frame-level F0 features and the averaging effect of acoustic modeling using Gaussians in the conventional F0 modeling approach. In this paper, we propose a method to improve the F0 prediction of HMM-based Mandarin speech synthesis in a post-filtering way. Syllable-level F0 features, e.g., length-normalized logF0 vectors or quantitative target approximation (qTA) parameters, are extracted from the F0 trajectories predicted by the conventional approach. These features are mapped towards natural ones by Gaussian bidirectional associative memory (GBAM) based transformation. Our subjective experiments indicate that the GBAM-based F0 post-filtering method using either logF0 vectors or qTA parameters can significantly improve the naturalness of synthetic speech. Using raw logF0 vectors for post-filtering can achieve better performance than using derived qTA parameters.",
+        "id": "555044ea45ce0a409eb5201b",
+        "title": "Improving F0 prediction using bidirectional associative memories and syllable-level F0 features for HMM-based Mandarin speech synthesis",
+        "year": 2014
+      },
+      {
+        "abstract": "This paper proposes a two-layer fundamental frequency (FO) modeling method for HMM-based parametric speech synthesis. The FO models are trained for each context- dependent phoneme in the conventional HMM-based speech synthesis system. Considering the super-segmental characteristics of FO features, an explicit syllable-layer FO model is introduced in this paper. At synthesis stage, the FO contour is generated by maximizing the combined likelihood functions of the phone-layer and syllable-layer FO models. The objective and subjective evaluation results in our experiments show that the proposed multi-layer FO modeling method can improve the performance of FO prediction for emotional speech synthesis.",
+        "id": "53e9affab7602d9703a4f8fa",
+        "title": "Multi-Layer F0 Modeling for HMM-Based Speech Synthesis",
+        "year": 2008
+      },
+      {
+        "abstract": "This paper proposes an asynchronous model structure for fundamental frequency(F0) and spectrum modeling in HMM-based parametric speech synthesis to improve the performance of F0 prediction. F0 and spectrum features are considered to be synchronous in the conventional system. Considering that the production of these two features is decided by the movement of different speech organs, an explicitly asynchronous model structure is introduced. At training stage. F0 models are training asynchronously with spectrum models. At synthesis stage, the two features are generated respectively. The objective and subjective evaluation results show the proposed method can effectively improve the accuracy of F0 prediction.",
+        "id": "53e9ba59b7602d9704671847",
+        "title": "Asynchronous F0 And Spectrum Modeling For Hmm-Based Speech Synthesis",
+        "year": 2009
+      },
+      {
+        "abstract": "\u2022We present a F0 modeling method which considers the intrinsic F0 property using deep neural networks (DNN) for statistical parametric speech synthesis.\u2022The F0 trajectories are parameterized using optimized discrete cosine transform (DCT) analysis to embody the long-term F0 property.\u2022A group of DNNs are utilized to describe contributions of context features at different prosodic levels to the observed F0 contours considering the additive nature of F0 generation.\u2022Two structures, cascade and parallel DNNs, are proposed and compared in our experiments.",
+        "id": "5736965a6e3b12023e56772d",
+        "title": "Modeling F0 trajectories in hierarchically structured deep neural networks",
+        "year": 2016
+      }
+    ]
+  }
+]
